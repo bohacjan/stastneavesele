@@ -1,0 +1,1 @@
+Hmmm, co zde napsat ?
